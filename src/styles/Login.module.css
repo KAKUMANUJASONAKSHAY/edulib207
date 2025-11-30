@@ -1,0 +1,125 @@
+.wrapper {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background: var(--bg, #fdfcf7);
+  padding: 24px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: 16px;
+  padding: 32px 28px;
+  width: min(420px, 92vw);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  transition: transform .08s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.title {
+  margin: 0 0 6px;
+  text-align: center;
+  font-family: Lora, Georgia, Cambria, "Times New Roman", Times, serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text, #1c1917);
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted, #6b7280);
+}
+
+.error {
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  color: #7c2d12;
+  padding: 10px 12px;
+  border-radius: 12px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.form input {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border, #e5e7eb);
+  background: #ffffff;
+  color: var(--text, #1c1917);
+  font-size: 14px;
+  outline: none;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.02);
+  transition: box-shadow .2s ease, border-color .2s ease;
+}
+
+.form input::placeholder { color: #9ca3af; }
+
+.form input:focus {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 4px rgba(217,119,6,0.25);
+}
+
+.form button {
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1c1917;
+  background: linear-gradient(180deg, #fbbf24, #f59e0b);
+  box-shadow: 0 6px 18px rgba(245,158,11,0.25);
+  cursor: pointer;
+  transition: transform .06s ease, box-shadow .2s ease;
+}
+
+.form button:hover { transform: translateY(-1px); }
+
+.footerText {
+  text-align: center;
+  margin-top: 18px;
+  color: var(--muted, #6b7280);
+  font-size: 14px;
+}
+
+.link {
+  color: #b45309;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color .2s ease;
+}
+
+.link:hover { color: #92400e; }
+
+.switch-link {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.switch-link span {
+  color: #b45309;
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color .2s ease, text-shadow .2s ease;
+}
+
+.switch-link span:hover {
+  color: #92400e;
+  text-shadow: 0 0 0 transparent;
+}

@@ -1,0 +1,16 @@
+@import "./tokens.css";
+@import "./animations.css";
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+::selection { background: #fde68a; color: var(--text); }
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ink-soft);
+}
+
+a { color: var(--accent-2); text-decoration: underline; text-underline-offset: 2px; }
+button { font-family: inherit; }
